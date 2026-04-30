@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash /Users/antonio.marquez/workspaces/cdk-x/cdkx-runner/.claude/skills/conventional-commits/scripts/analyze-changes.sh)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
