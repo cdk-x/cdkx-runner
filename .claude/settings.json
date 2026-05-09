@@ -3,7 +3,21 @@
     "allow": [
       "Bash(bash /Users/antonio.marquez/workspaces/cdk-x/cdkx-runner/.claude/skills/conventional-commits/scripts/analyze-changes.sh)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "mcp__atlassian__getAccessibleAtlassianResources",
+      "mcp__atlassian__getConfluenceSpaces",
+      "mcp__atlassian__searchConfluenceUsingCql",
+      "mcp__atlassian__getPagesInConfluenceSpace",
+      "mcp__atlassian__getConfluencePage",
+      "mcp__atlassian__getConfluencePageDescendants",
+      "mcp__atlassian__createConfluencePage",
+      "mcp__atlassian__updateConfluencePage",
+      "mcp__atlassian__getJiraIssue",
+      "mcp__atlassian__getJiraProjectIssueTypesMetadata",
+      "mcp__atlassian__getJiraIssueTypeMetaWithFields",
+      "mcp__atlassian__createJiraIssue",
+      "mcp__atlassian__getIssueLinkTypes",
+      "mcp__atlassian__createIssueLink"
     ]
   }
 }
