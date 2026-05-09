@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**cdkx-runner** is the execution runtime for [CDKx](https://github.com/jumptothecloud/cdkx). It reads JSON stack manifests produced by CDKx, resolves a DAG of infrastructure resources, executes them in dependency order against the target cloud provider(s), manages state across runs, and streams real-time execution events.
+**cdkx-runner** is the execution runtime for [CDKx](https://github.com/cdkx/cdkx). It reads JSON stack manifests produced by CDKx, resolves a DAG of infrastructure resources, executes them in dependency order against the target cloud provider(s), manages state across runs, and streams real-time execution events.
 
 ```
 cdkx (manifest generator)
@@ -19,6 +19,10 @@ cdkx-runner (this repo)
 ```
 
 Go version: **1.24**
+
+## JIRA Project
+
+- **jira project:** cdkx
 
 ## Commands
 
@@ -90,3 +94,8 @@ Always load the relevant skill before implementing — do not rely on general Go
 - Test files live alongside the code they test (`foo_test.go` next to `foo.go`).
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/) — use the `conventional-commits` skill.
 - Suggested scopes: `manifest`, `dag`, `executor`, `provider`, `state`, `event`, `cmd`, `repo`.
+
+<!-- SPECKIT START -->
+For additional context about technologies to be used, project structure,
+shell commands, and other important information, read the current plan
+<!-- SPECKIT END -->
